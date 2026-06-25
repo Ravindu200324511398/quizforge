@@ -1,0 +1,6 @@
+node_modules/
+backend/data/*.db
+backend/data/avatars/*
+!backend/data/avatars/.gitkeep
+.env
+build/
